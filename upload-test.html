@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Upload Device Photo</h2>
+
+<form action="http://localhost:3000/upload/device-photo"
+      method="post"
+      enctype="multipart/form-data">
+
+<label>Listing ID:</label>
+<input type="number" name="listingId" value="1" />
+
+<br><br>
+
+<label>Select Image:</label>
+<input type="file" name="file" />
+
+<br><br>
+
+<button type="submit">Upload</button>
+
+</form>
+
+</body>
+</html>
